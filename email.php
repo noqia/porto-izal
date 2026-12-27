@@ -117,7 +117,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $mail->isSMTP();
         $mail->Host       = 'smtp.zoho.com';
         $mail->SMTPAuth   = true;
-        $mail->Username   = 'noreply@fahrizalportofolio.my.id';
+        $mail->Username   = '';// Ganti dengan password email Anda
         $mail->Password   = ''; // Ganti dengan password email Anda
         $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
         $mail->Port       = 465;
@@ -128,8 +128,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         $subject = htmlspecialchars($_POST['subject']);
         $message = htmlspecialchars($_POST['message']);
 
-        $mail->setFrom('noreply@fahrizalportofolio.my.id', 'Form Kontak Website');
-        $mail->addAddress('fahrisyad@gmail.com', 'Admin Portofolio');
+        $mail->setFrom('...', 'Form Kontak Website');
+        $mail->addAddress('....', 'Admin Portofolio');
         $mail->addReplyTo($email, $name);
 
         // Isi Pesan
